@@ -33,7 +33,7 @@ Every character goes through the same steps:
 | elenor.blend, elenor.fbx | Elenor |
 | p86(normal).blend, p86(normal).fbx | Patient 86, normal form |
 | P86(MUTED).fbx | Patient 86, mutant form |
-| zaraabnormal.blend, zaraabnormal.fbx | ZRA |
+| zaraabnormal.blend, zaraabnormal.fbx | ZARA |
 | animations/drweb | Idle and Walk animations for the Doctor |
 | previews | Preview screenshots of the characters |
 
