@@ -21,7 +21,7 @@ Every character goes through the same steps:
 |---|---|---|
 | Blender | [add version] | Cleaning models and exporting FBX |
 | Mixamo | Web service | Rigging and animation |
-| Unreal Engine | 4.27 | Learned in v1.0, game build planned for v2.0 |
+| Unreal Engine | 5 | Learned in v1.0, game build planned for v2.0 |
 | Sketchfab | Web service | Source of licensed models |
 | Jira | Cloud | Scrum planning  |
 
