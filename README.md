@@ -40,7 +40,7 @@ Every character goes through the same steps:
 ## Animations
 
 - The Doctor has Idle and Walk animations.
-- ZRA and the P86 Mutant have Run animations.
+- ZARA and the P86 Mutant have Run animations.
 
 
 ## Known problems
